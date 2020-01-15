@@ -1,4 +1,4 @@
-Translations are kept in the [Statamic core](https://github.com/statamic/three-cms) inside `resources/lang`. Pull Requests with changes to these files will be reviewed and merged swiftly.
+Translations are kept in the [Statamic core](https://github.com/statamic/cms) inside `resources/lang`. Pull Requests with changes to these files will be reviewed and merged swiftly.
 
 ## Generating Translation Files
 
